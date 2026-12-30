@@ -3,6 +3,6 @@ def celsius_to_fahrenheit(celsius):
     return celsius * 9 / 5
 
 
-def fahrenheit_to_celsius(fahrenheit):
+def fahrenheit_to_celsius(degrees_f):
     """Convert degrees Fahrenheit to Celsius."""
-    return (fahrenheit - 32) * 5 / 9
+    return (degrees_f - 32) * 5 / 9
